@@ -12,7 +12,7 @@ function App() {
         </p>
         <a
           className="App-link"
-          href="https://techstrota.com"
+          href="https://crome.com"
           target="_blank"
           rel="noopener noreferrer"
         >
