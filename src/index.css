@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -11,3 +12,12 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+=======
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+}
+>>>>>>> 59a8f9de00521fb4380756142978e085e39bef83

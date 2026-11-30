@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import logo from './logo.svg';
 import './App.css';
 
@@ -20,6 +21,28 @@ function App() {
       </header>
     </div>
   );
+=======
+
+import React from 'react';
+
+import Header from './Components/Header';
+import Home from './Pages/Home';
+import About from './Pages/About';
+import Contact from './Pages/Contact';
+import Footer from './Components/Footer';
+import './App.css';
+
+function App() {
+    return (
+        <div>
+            <Header />
+            <Home />
+            <About />
+            <Contact />
+            <Footer />
+        </div>
+    );
+>>>>>>> 59a8f9de00521fb4380756142978e085e39bef83
 }
 
 export default App;

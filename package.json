@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "automobile",
+=======
+  "name": "app",
+>>>>>>> 59a8f9de00521fb4380756142978e085e39bef83
   "version": "0.1.0",
   "private": true,
   "dependencies": {
