@@ -12,7 +12,7 @@ function App() {
         </p>
         <a
           className="App-link"
-          href="https://crome.com"
+          href="https://youtube.com"
           target="_blank"
           rel="noopener noreferrer"
         >
